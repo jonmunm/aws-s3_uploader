@@ -24,7 +24,6 @@ Configure these variables in your `.env` file or system environment:
 
 | Variable | Description | Required |
 | :--- | :--- | :--- |
-
 | `EXCEL_BASE_PATH` | Path to the `.xlsx` manifest file | Yes |
 | `RUNS_BASE_PATH` | Path to the folder where runs are saved locally | Yes |
 | `USE_CLOUDWATCH_LOGS` | Set to `True` to enable custom metrics | No |
